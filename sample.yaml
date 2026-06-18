@@ -1,0 +1,15 @@
+---
+- name: My First Playbook
+  hosts: all
+  tasks:
+    - name: Welcome Message
+      debug:
+        msg: "Welcome to Ansible"
+
+    - name: Learning Message
+      debug:
+        msg: "I am learning Ansible Playbooks"
+
+    - name: Final Message
+      debug:
+        msg: "Playbook executed successfully"
